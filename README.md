@@ -4,10 +4,12 @@ SnapID is an AI-based image classification web application built using Python, P
 
 ## Features
 
-- Upload images in JPG/PNG format
-- Classify images using a pre-trained ResNet18 model
-- Display prediction results with confidence scores
-- Simple and interactive Streamlit user interface
+- Upload images through a web interface
+- AI-based image classification
+- Pretrained ResNet18 deep learning model
+- Top-5 predictions with confidence scores
+- Fast inference using PyTorch
+- Simple Streamlit deployment
 
 ## Technologies Used
 
